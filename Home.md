@@ -48,6 +48,15 @@ choice of transitions:
 - concave
 - zoom
 
+
+## Fragments
+
+Place this after the element that should come up incrementally (a fragment)
+```html5
+<!-- .element: class="fragment" data-fragment-index="2"-->
+```
+notice that you can change order there too by using the index
+
 ## Tips on using Markdown
 
 ## Known Bugs
