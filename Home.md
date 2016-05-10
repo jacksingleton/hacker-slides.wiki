@@ -1,7 +1,7 @@
 Hacker Slides allows the creation of HTML5 presentations using the reveal.js framework.
 It has a built-in markdown editor (using github flavoured markdown) and a preview.
 
-## How to
+## Changing Backgrounds
 To access the features of reveal.js to customise the look and transition of slides, we can insert commands using the following example syntax (which will add a background image to a slide):
 
 ```html5
@@ -31,6 +31,11 @@ To access the features of reveal.js to customise the look and transition of slid
 <!-- .slide: data-background-video="video.mp4,video.webm" -->
 ```
 can use animgifs too
+
+### iframes
+```html5
+<!-- .slide: data-background-iframe="https://yourserver.com/coolpage" -->
+```
 
 ## Transitions
 
