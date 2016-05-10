@@ -2,7 +2,7 @@ Hacker Slides allows the creation of HTML5 presentations using the reveal.js fra
 It has a built-in markdown editor (using github flavoured markdown) and a preview.
 
 ## Images and iframes
-You can add images using standard html tags, but why not do something more fancy and pull and image from Davros:
+You can add images using standard html tags, but why not do something more fancy and pull an image from Davros:
 
 ```html5
 <img src="https://sandstorm:hfd6jhf89JHGdf98udsl@api-31052a61d12babd65be678a416e5ss.server.net/remote.php/webdav/logo.png" width=400 style="background-color:white;"/>
