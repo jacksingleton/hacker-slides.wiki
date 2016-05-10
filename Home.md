@@ -65,5 +65,6 @@ notice that you can change order there too by using the index
 ## Tips on using Markdown
 
 ## Known Bugs
-
+- many of the transitions and background effects don't render in the preview.
+you may need to open the presentation and refresh to see the effects.
 
