@@ -1,6 +1,19 @@
 Hacker Slides allows the creation of HTML5 presentations using the reveal.js framework.
 It has a built-in markdown editor (using github flavoured markdown) and a preview.
 
+## Images and iframes
+You can add images using standard html tags, but why not do something more fancy and pull and image from Davros:
+
+```html5
+<img src="https://sandstorm:hfd6jhf89JHGdf98udsl@api-31052a61d12babd65be678a416e5ss.server.net/remote.php/webdav/logo.png" width=400 style="background-color:white;"/>
+```
+
+add iframes also using standard html
+
+```html5
+<iframe src="https://server.net" width="600" height="200"></iframe>
+```
+
 ## Changing Backgrounds
 To access the features of reveal.js to customise the look and transition of slides, we can insert commands using the following example syntax (which will add a background image to a slide):
 
