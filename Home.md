@@ -76,6 +76,8 @@ Place this after the element that should come up incrementally (a fragment)
 notice that you can change order there too by using the index
 
 ## Tips on using Markdown
+Try the tutorial available at https://www.markdowntutorial.com/ for basic tips
+Or you can visit https://www.markdownguide.org/ to get some background on syntax and a getting started guide.
 
 ## Known Bugs
 - many of the transitions and background effects don't render in the preview.
